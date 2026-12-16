@@ -11,7 +11,7 @@ module data-sources the lab VPC/subnet by tag and adds **one** box, with **no ch
 
 ## Prerequisites
 
-1. **AWS SSO** logged in: `aws sso login --profile vpcopilot` (account `113938649684`, us-east-2).
+1. **AWS SSO** logged in: `aws sso login --profile vpcopilot` (us-east-2).
 2. **The `vpcopilot-lab` estate exists** (this box reuses its VPC + origin). `make check` verifies it.
 3. **The Larkspur origin is running.** For a proof, start just the origin in `../vpcopilot-lab`
    (`make -C ../vpcopilot-lab lab-up`, then optionally `make -C ../vpcopilot-lab nap-down`… — or start
@@ -28,7 +28,7 @@ module data-sources the lab VPC/subnet by tag and adds **one** box, with **no ch
 ```bash
 make check                 # profile + lab-VPC readiness
 make apply                 # generates the keypair, then terraform apply (you approve the plan)
-make onboard JWT=~/Downloads/nginx-one-A-S00033488.jwt \
+make onboard JWT=~/Downloads/license.jwt \
              CERT=~/Downloads/nginx-repo.crt KEY=~/Downloads/nginx-repo.key
 ```
 
