@@ -28,15 +28,15 @@ _MARK = (
     '<path d="M12 1.9 4 4.9v6.3c0 5.1 3.3 9 8 10.5 4.7-1.5 8-5.4 8-10.5V4.9L12 1.9Z" '
     'stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>'
     '<rect x="6.2" y="10.1" width="11.6" height="4.4" rx="2.2" '
-    'transform="rotate(-38 12 12.3)" fill="#e4002b"/>'
+    'transform="rotate(-38 12 12.3)" fill="#0F766E"/>'
     '<circle cx="12" cy="12.3" r="1.05" fill="#fff"/>'
     '</svg></span>'
 )
 
 
 _CSS = """
-:root{--ink:#17181c;--navy:#111317;--f5:#e4002b;--grey:#6a7282;--line:#e4e2e6;
- --ok:#009639;--amber:#b45a00;--bg:#f5f5f7}
+:root{--ink:#17181c;--navy:#111317;--f5:#0F766E;--grey:#6a7282;--line:#e4e2e6;
+ --ok:#0F766E;--amber:#b45a00;--bg:#f5f5f7}
 *{box-sizing:border-box}
 body{margin:0;font:14px/1.5 "Aptos","Aptos Display",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
 header{background:var(--navy);color:#fff;padding:14px 28px;border-bottom:3px solid var(--f5);display:flex;align-items:center;gap:12px}
